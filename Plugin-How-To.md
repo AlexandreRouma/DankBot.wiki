@@ -1,0 +1,33 @@
+## Intro
+This page will tell you how to create your own plugins and load them on DankBot ! it can be usefull if you want custom commands but don't want to change the source code itself.
+
+## How it works
+When DankBot starts, it looks for the files in the `plugins/` folder. Then, it loads it and verifies that it is valid and call its `_load()` function.
+
+## How about a little example
+Here is the classic "Hello World" example for DankBot
+```JS
+var Discord = require("discord.js");
+var CommandManager = require("../command-manager");
+var client;
+
+module.exports._plugin_info = {
+    name: "helloworld",                                     // Plugin name
+    author: "xX_WhatsTheGeek_Xx",                           // Plugin author name
+    plugin_url: "https://github.com/AlexandreRouma/DankBot" // Url where you can download the plugin or get info about it
+}
+
+module.exports._load = function (_client) {
+    client = _client;
+    CommandManager.registerCommand("HELLOWORLD", "HW", "helloworld", "Say 'Hellow World' !", false, helloworld); // register the command
+}
+
+function helloworld(client, message, msg, args) {
+    message.channel.send("Hello World"); // Send back "Hello World"
+}
+```
+## API Documentation
+TO_DO
+## Requirements
+1. Plugin MUST contain a `_plugin_info` that contain a valid name (Only lowercase, numbers, _ and -)
+2. File must end in `.js` obviously
