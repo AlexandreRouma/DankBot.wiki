@@ -11,15 +11,20 @@ var Discord = require("discord.js");
 var CommandManager = require("../command-manager");
 var client;
 
-module.exports._plugin_info = {
-    name: "helloworld",                                     // Plugin name
-    author: "xX_WhatsTheGeek_Xx",                           // Plugin author name
-    plugin_url: "https://github.com/AlexandreRouma/DankBot" // Url where you can download the plugin or get info about it
+module.exports._plugin_info = { // All of these need to be present, but doesn't need to be filled in (except if "REQUIRED")
+    name: "helloworld",                                      // Plugin name (REQUIRED)
+    author: "xX_WhatsTheGeek_Xx",                            // Plugin author 
+    plugin_url: "https://github.com/AlexandreRouma/DankBot", // Plugin URL (github/wiki/info page/etc...)
+    version: "1.0",                                          // Plugin version
+    description: "Test plugin !",                            // Plugin description
+    additional_info: {                                       // Additional info about the plugin (doesn't have to contain anything)
+        what_you_want_here: "hey !"
+    }
 }
 
 module.exports._load = function (_client) {
     client = _client;
-    CommandManager.registerCommand("HELLOWORLD", "HW", "helloworld", "Say 'Hellow World' !", false, helloworld); // register the command
+    CommandManager.registerCommand("HELLOWORLD", "HW", "helloworld", "Say 'Hellow World' !", false, helloworld);
 }
 
 function helloworld(client, message, msg, args) {
