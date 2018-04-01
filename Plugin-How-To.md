@@ -14,7 +14,7 @@ var client;
 module.exports._plugin_info = { // All of these need to be present, but doesn't need to be filled in (except if "REQUIRED")
     name: "helloworld",                                      // Plugin name (REQUIRED)
     author: "xX_WhatsTheGeek_Xx",                            // Plugin author 
-    plugin_url: "https://github.com/AlexandreRouma/DankBot", // Plugin URL (github/wiki/info page/etc...)
+    url: "https://github.com/AlexandreRouma/DankBot",        // Plugin URL (github/wiki/info page/etc...)
     version: "1.0",                                          // Plugin version
     description: "Test plugin !",                            // Plugin description
     additional_info: {                                       // Additional info about the plugin (doesn't have to contain anything)
