@@ -12,7 +12,7 @@ var CommandManager = require("../command-manager");
 var client;
 
 module.exports._plugin_info = { // All of these need to be present, but doesn't need to be filled in (except if "REQUIRED")
-    name: "hello-world",                                      // Plugin name (REQUIRED)
+    name: "hello-world",                                     // Plugin name (REQUIRED)
     author: "xX_WhatsTheGeek_Xx",                            // Plugin author 
     url: "https://github.com/AlexandreRouma/DankBot",        // Plugin URL (github/wiki/info page/etc...)
     version: "1.0",                                          // Plugin version
