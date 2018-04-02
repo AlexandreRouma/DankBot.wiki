@@ -16,7 +16,7 @@ module.exports._plugin_info = { // All of these need to be present, but doesn't 
     author: "xX_WhatsTheGeek_Xx",                            // Plugin author 
     url: "https://github.com/AlexandreRouma/DankBot",        // Plugin URL (github/wiki/info page/etc...)
     version: "1.0",                                          // Plugin version
-    description: "Hello World plugin !",                            // Plugin description
+    description: "Hello World plugin !",                     // Plugin description
     additional_info: {                                       // Additional info about the plugin (doesn't have to contain anything)
         what_you_want_here: "hey !"
     }
