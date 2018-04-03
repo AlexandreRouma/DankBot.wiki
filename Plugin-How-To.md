@@ -33,7 +33,9 @@ function helloworld(client, message, msg, args) {
 }
 ```
 ## API Documentation
-TO_DO
+You can use any library you want. You just need to install it to DankBot using `npm install --save [name]` and `var name = require("name")` it like usual.
+
+
 ## Requirements
 1. Plugin MUST contain a `_plugin_info` that contain a valid name (Only lowercase, numbers, _ and -)
 2. File must end in `.js` obviously
