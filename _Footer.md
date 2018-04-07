@@ -1,0 +1,2 @@
+If you enjoy this bot, make sure you follow the awesome poeple who helped make this bot !
+Also, if you want to help out, you can contribute to the bot or donate, you will be added to the special thanks list and command !
