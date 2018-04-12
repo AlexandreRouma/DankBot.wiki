@@ -1,3 +1,6 @@
+## Disclaimer
+This page isn't done yet :/
+
 ## Install NodeJS
 DankBot requires NodeJS to run.
 ### On Windows / OSX
