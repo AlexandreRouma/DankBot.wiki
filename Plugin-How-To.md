@@ -41,3 +41,4 @@ You can use any library you want. You just need to install it to DankBot using `
 ## Requirements
 1. Plugin MUST contain a `_plugin_info` that contain a valid name (Only lowercase, numbers, _ and -)
 2. File must end in `.js` obviously
+3. Use a seperate `resources` directory for the plugin's config/resource files. (eg: `MyPlugin/resources/config/config.json`)
